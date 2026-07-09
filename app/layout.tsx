@@ -1,20 +1,11 @@
 import type { Metadata } from 'next';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/inter/400.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/inter/500.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/inter/600.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/inter/700.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/manrope/500.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/manrope/700.css';
-// @ts-expect-error - fontsource CSS imports don't have TypeScript declarations
 import '@fontsource/manrope/800.css';
-// Suppress TypeScript error for side-effect CSS import when no declaration file is present
-// @ts-expect-error - local CSS import doesn't need TypeScript declarations
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
